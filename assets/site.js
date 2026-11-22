@@ -37,7 +37,7 @@ onScroll();
 // User-controlled previews: no autoplay, timers, or motion required to read the hero.
 const featuredProjects = [
   { name: 'Ember', id: 'ember', image: 'ember-home', alt: 'Ember home screen with a glowing orb, a greeting, and suggested questions', phone: true, category: 'AI · Institutional intelligence', status: 'In beta', outcome: 'Ask a question.\nGet a verified answer.', proof: 'Voice and text, on any device' },
-  { name: 'Ember Feedback', id: 'ember-feedback', image: 'ember-feedback', alt: 'Ember Feedback review screen with a student paper, highlighted evidence, and a drafted grade', category: 'AI · Feedback & grading', status: 'In beta', outcome: 'A first pass, ready\nwhen the instructor is.', proof: '250+ assignments connected in beta' },
+  { name: 'Ember Feedback', id: 'ember-feedback', image: 'ember-feedback-review', alt: 'Ember Feedback review screen with a student paper, highlighted evidence, and a drafted grade', category: 'AI · Feedback & grading', status: 'In beta', outcome: 'A first pass, ready\nwhen the instructor is.', proof: '250+ assignments connected in beta' },
   { name: 'Faculty Flow', id: 'faculty-flow', image: 'facultyflow', alt: 'Faculty Flow credentialing dashboard', category: 'AI · Faculty credentialing', status: 'In production', outcome: 'From credentials\nto a clear decision.', proof: 'Supporting 400+ faculty' },
 ];
 const featureButtons = [...document.querySelectorAll('[data-feature]')];

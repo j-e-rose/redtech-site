@@ -22,7 +22,7 @@ The challenge picker connects four common problems to relevant portfolio example
 
 ### Screenshots
 
-The WebP screenshots are optimized copies; full-size previews use the PNGs. The five older PNGs are redacted portfolio assets: preserve their redactions when replacing images. The Ember and Ember Feedback images contain no real data. Ember was rendered from its web client with a made-up question and figures and its header relabelled "Sample data"; Ember Feedback was rendered from its fixtures-only build (a fictional course and students). Recapture them the same way, never from the live services. Portfolio work includes both institutional and consulting projects, owned by their respective organizations.
+The WebP screenshots are optimized copies; full-size previews use the PNGs. The five older PNGs are redacted portfolio assets: preserve their redactions when replacing images. The Ember and Ember Feedback images contain no real data. Ember was rendered from its web client with a made-up question and figures and its header relabelled "Sample data"; Ember Feedback was rendered from its fixtures-only build (a fictional course and students), and even so the student's name, initials, submission note, and a person's name inside the sample paper are blurred in the page before capture, so nothing in the image reads as a real student's record. Keep that blur when recapturing, and give a replaced screenshot a new file name so no browser keeps showing the old one. Recapture them the same way, never from the live services. Portfolio work includes both institutional and consulting projects, owned by their respective organizations.
 
 ## Deployment
 
