@@ -60,7 +60,35 @@
         "name": "Justin Rose",
         "jobTitle": "Founder & Principal"
       },
-      "knowsAbout": ["Custom software development", "Higher education technology", "AI agents", "Data analytics platforms", "Cloud infrastructure", "AI integration"]
+      "knowsAbout": ["Custom software development", "Higher education technology", "AI agents", "Data analytics platforms", "Cloud infrastructure", "AI integration"],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "url": "https://syllabusready.com",
+          "itemOffered": {
+            "@type": "SoftwareApplication",
+            "name": "SyllabusReady",
+            "url": "https://syllabusready.com",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Web",
+            "description": "Accessible WCAG 2.1 AA and PDF/UA-1 syllabus remediation and course-readiness checking for higher education.",
+            "publisher": {"@id": "https://redtech.app/#organization"}
+          }
+        },
+        {
+          "@type": "Offer",
+          "url": "https://higheredbench.com",
+          "itemOffered": {
+            "@type": "SoftwareApplication",
+            "name": "HigherEdBench",
+            "url": "https://higheredbench.com",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "description": "Institutional peer benchmarking, CIP-4 degree program viability scoring, and board-ready federal data reports across 5,747 U.S. colleges.",
+            "publisher": {"@id": "https://redtech.app/#organization"}
+          }
+        }
+      ]
     },
     {
       "@type": "WebSite",
@@ -81,7 +109,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=98e60bf1f423">
+<link rel="stylesheet" href="/assets/site.css?v=4033a98aeaed">
 <script src="/assets/site.js?v=c7805a7d0027" defer></script>
 </head>
 <body id="top">
@@ -99,6 +127,7 @@
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span class="menu-label">Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span></button>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
       <a href="#work">Work</a>
+      <a href="#products">Products</a>
       <a href="#start">Start here</a>
       <a href="#services">Services</a>
       <a href="#process">Approach</a>
@@ -339,6 +368,41 @@ Get a verified answer.</h2>
   </div>
 </section>
 
+<section class="section products" id="products" aria-labelledby="products-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Independent products</p>
+      <h2 id="products-title"><span class="line">Software we build</span> <span class="line">and operate ourselves.</span></h2>
+      <p class="section-lede">Alongside custom client work, REDTech Solutions builds and runs standalone products for higher education — ready for any campus without a custom build.</p>
+    </div>
+    <div class="product-grid">
+      <article class="product-card reveal">
+        <p class="product-meta"><span>Accessibility · Course readiness</span><span class="status" data-state="live">Live</span></p>
+        <h3>SyllabusReady</h3>
+        <p class="product-lede">Accessible WCAG 2.1 AA and PDF/UA-1 syllabus remediation and course-readiness checking for higher education.</p>
+        <ul class="checks product-facts">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>4 export formats</strong> — LMS HTML, PDF/UA-1, Word, and Summary</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Zero file retention</strong> — uploaded documents are not stored</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Built for Canvas, Brightspace, and Blackboard</strong></span></li>
+        </ul>
+        <a class="arrow-link product-link" href="https://syllabusready.com" target="_blank" rel="noopener" data-track="product_syllabusready"><span>Visit SyllabusReady <small>syllabusready.com</small></span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+      </article>
+
+      <article class="product-card reveal">
+        <p class="product-meta"><span>Higher-ed intelligence · Benchmarking</span><span class="status" data-state="live">Live</span></p>
+        <h3>HigherEdBench</h3>
+        <p class="product-lede">Institutional peer benchmarking, CIP-4 degree program viability scoring, and board-ready federal data reports across 5,747 U.S. colleges.</p>
+        <ul class="checks product-facts">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>5,747 U.S. institutions</strong> — federal peer benchmarking</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>215,000+ federal degree cohorts</strong> — CIP-4 viability scoring</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span><strong>Board-ready PDF exports &amp; weekly brief</strong></span></li>
+        </ul>
+        <a class="arrow-link product-link" href="https://higheredbench.com" target="_blank" rel="noopener" data-track="product_higheredbench"><span>Visit HigherEdBench <small>higheredbench.com</small></span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="section starting-point" id="start" aria-labelledby="start-title">
   <div class="wrap">
     <div class="section-head">
@@ -517,7 +581,7 @@ More moving forward.</h3>
   <div class="wrap">
     <div class="footer-top">
       <a class="brand" href="#top" aria-label="REDTech Solutions home"><span class="brand-mark" aria-hidden="true">R</span><span class="brand-type">REDTech<small>Solutions</small></span></a>
-      <nav class="footer-links" aria-label="Footer"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Approach</a><a href="#faq">FAQ</a><a href="tel:+18505166913">850.516.6913</a></nav>
+      <nav class="footer-links" aria-label="Footer"><a href="#work">Work</a><a href="#products">Products</a><a href="#services">Services</a><a href="#process">Approach</a><a href="#faq">FAQ</a><a href="https://syllabusready.com" target="_blank" rel="noopener" data-track="footer_syllabusready">SyllabusReady <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a><a href="https://higheredbench.com" target="_blank" rel="noopener" data-track="footer_higheredbench">HigherEdBench <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a><a href="tel:+18505166913">850.516.6913</a></nav>
     </div>
     <div class="footer-bottom"><span>© <span id="year">2026</span> REDTech Solutions LLC</span><span>304 E Pine Street · Lakeland, FL 33801</span><span>Independent studio. Lasting impact.</span></div>
   </div>
